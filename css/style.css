@@ -352,6 +352,38 @@ footer h2{
 
         display:none;
     }
+    .light-mode .nav-links{
+
+    background:white !important;
+
+}
+
+.light-mode .nav-links li{
+
+    background:white !important;
+
+}
+
+.light-mode .nav-links a{
+
+    color:black !important;
+
+}
+
+.light-mode .nav-links a:hover{
+
+    color:#f97316 !important;
+
+}
+@media(max-width:768px){
+
+    .light-mode .nav-links{
+
+        background:white !important;
+
+    }
+
+}
 
     .nav-links.active{
         display:flex;
